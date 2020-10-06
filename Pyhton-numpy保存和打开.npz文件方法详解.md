@@ -11,3 +11,7 @@ datas = np.load('hellofile.npz')
 print(datas.files)
 print(datas['a'])
 print(datas['b'])
+
+['a', 'b']
+[0 1 2 3]
+[4 5 6 7 8]
