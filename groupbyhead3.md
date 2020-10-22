@@ -1,0 +1,1 @@
+df.sort_values(['job','count'],ascending=False).groupby('job').head(3)
